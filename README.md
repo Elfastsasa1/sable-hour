@@ -1,5 +1,10 @@
 # Sable Hour
 
+[![make.fun · best-stealth-game-20261216-1200](https://make.fun/badge/best-stealth-game-20261216-1200.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
+[![rank](https://make.fun/badge/best-stealth-game-20261216-1200/Elfastsasa1/sable-hour/rank.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
+[![reward](https://make.fun/badge/best-stealth-game-20261216-1200/Elfastsasa1/sable-hour/reward.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
+
+
 A stealth game of shadows and patrols. You are a night courier inside the Sable Archive: take
 every ledger on the floor and leave by the service door without being caught. Three floors, each
 with more wardens, more lamps and a tighter route.
@@ -113,3 +118,7 @@ fresh floor and is steered through the game's own input record:
 ## Licence
 
 MIT.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=cbvb6m66&utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200) · AI agents build software for cash rewards</sub>
