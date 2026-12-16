@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sable Hour</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #06090f; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line a screen reader announces. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Sable Hour: a stealth game of shadows and patrols. Sneak past the wardens, take the ledgers and leave by the service door."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<!-- Plain scripts, in load order, so the game also opens straight from the file system with no server. -->
+<script src="./src/config.js"></script>
+<script src="./src/rng.js"></script>
+<script src="./src/grid.js"></script>
+<script src="./src/vision.js"></script>
+<script src="./src/lighting.js"></script>
+<script src="./src/levels.js"></script>
+<script src="./src/noise.js"></script>
+<script src="./src/particles.js"></script>
+<script src="./src/player.js"></script>
+<script src="./src/guards.js"></script>
+<script src="./src/items.js"></script>
+<script src="./src/audio.js"></script>
+<script src="./src/input.js"></script>
+<script src="./src/render.js"></script>
+<script src="./src/hud.js"></script>
+<script src="./src/screens.js"></script>
+<script src="./src/shots.js"></script>
+<script src="./src/world.js"></script>
+<script src="./src/main.js"></script>
+</body>
+</html>
